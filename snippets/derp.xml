@@ -27,7 +27,7 @@
 
   <project path="bionic" name="android_bionic" remote="derp" />
 
-  <project path="bootable/recovery" name="android_bootable_recovery" remote="derp" />
+  <project path="bootable/recovery" name="android_bootable_recovery" remote="zeroone" />
 
   <project path="build/blueprint" name="android_build_blueprint" remote="derp" />
 
