@@ -31,7 +31,7 @@
 
   <project path="build/blueprint" name="android_build_blueprint" remote="derp" />
 
-  <project path="build/make" name="android_build" remote="derp" >
+  <project path="build/make" name="android_build" remote="zeroone" >
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -40,7 +40,7 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
 
-  <project path="build/soong" name="android_build_soong" groups="pdk,tradefed,sysui-studio" remote="derp" />
+  <project path="build/soong" name="android_build_soong" groups="pdk,tradefed,sysui-studio" remote="zeroone" />
 
   <project path="external/bouncycastle" name="android_external_bouncycastle" remote="derp" />
   <project path="external/exfatprogs" name="android_external_exfatprogs" groups="pdk" remote="derp" />
