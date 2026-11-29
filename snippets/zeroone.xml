@@ -78,7 +78,7 @@
   <project path="packages/apps/DerpWalls" name="android_packages_apps_DerpWalls" remote="derp" />
   <project path="packages/apps/DerpFestParts" name="android_packages_apps_DerpFestParts" remote="derp" />
   <project path="packages/apps/DerpSummarizer" name="android_packages_apps_DerpSummarizer" remote="derp" />
-  <project path="packages/apps/Changelog" name="android_packages_apps_Changelog" remote="derp" />
+  <project path="packages/apps/Changelog" name="android_packages_apps_Changelog" remote="zeroone" />
   <project path="packages/apps/DocumentsUI" name="android_packages_apps_DocumentsUI" groups="pdk-cw-fs,pdk-fs" remote="derp" />
   <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="derp" />
   <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="derp" />
@@ -88,7 +88,7 @@
   <project path="packages/apps/Prospect" name="android_packages_apps_Prospect" remote="derp" revision="16" />
   <project path="packages/apps/SimpleDeviceConfig" name="android_packages_apps_SimpleDeviceConfig" remote="derp" />
   <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="zeroone" />
-  <project path="packages/apps/Settings/DerpFestCustomizations" name="android_packages_apps_ZeroOneCustomizations" remote="zeroone" />
+  <project path="packages/apps/Settings/ZeroOneCustomizations" name="android_packages_apps_ZeroOneCustomizations" remote="zeroone" />
   <project path="packages/apps/Smartspacer" name="android_packages_apps_Smartspacer" remote="derp" />
   <project path="packages/apps/SystemUIFundamental" name="android_packages_apps_SystemUIFundamental" remote="derp" />
   <project path="packages/apps/DerpFestClocks" name="android_packages_apps_DerpFestClocks" remote="derp" />
