@@ -54,7 +54,7 @@
   <project path="external/llama.cpp" name="android_external_llama.cpp" remote="derp" />
   <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" groups="pdk" remote="derp" />
 
-  <project path="device/lineage/sepolicy" name="android_device_derpfest_sepolicy" remote="derp" />
+  <project path="device/lineage/sepolicy" name="android_device_derpfest_sepolicy" remote="zeroone" />
 
   <project path="hardware/google/pixel-sepolicy" name="android_hardware_google_pixel-sepolicy" remote="derp" />
   <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="derp" />
@@ -94,7 +94,7 @@
   <project path="packages/apps/DerpFestClocks" name="android_packages_apps_DerpFestClocks" remote="derp" />
   <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="derp" />
   <project path="packages/apps/TV" name="android_packages_apps_TV" groups="pdk" remote="derp" />
-  <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="derp" />
+  <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="zeroone" />
   <project path="packages/apps/WallpaperPicker2" name="android_packages_apps_WallpaperPicker2" remote="derp" />
   <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="derp" />
   <project path="packages/modules/Connectivity" name="android_packages_modules_Connectivity" remote="derp" />
