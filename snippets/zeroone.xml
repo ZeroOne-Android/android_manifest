@@ -54,7 +54,7 @@
   <project path="external/llama.cpp" name="android_external_llama.cpp" remote="derp" />
   <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" groups="pdk" remote="derp" />
 
-  <project path="device/lineage/sepolicy" name="android_device_derpfest_sepolicy" remote="zeroone" />
+  <project path="device/lineage/sepolicy" name="android_device_zeroone_sepolicy" remote="zeroone" />
 
   <project path="hardware/google/pixel-sepolicy" name="android_hardware_google_pixel-sepolicy" remote="derp" />
   <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="derp" />
@@ -88,7 +88,7 @@
   <project path="packages/apps/Prospect" name="android_packages_apps_Prospect" remote="derp" revision="16" />
   <project path="packages/apps/SimpleDeviceConfig" name="android_packages_apps_SimpleDeviceConfig" remote="derp" />
   <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="zeroone" />
-  <project path="packages/apps/Settings/DerpFestCustomizations" name="android_packages_apps_DerpFestCustomizations" remote="zeroone" />
+  <project path="packages/apps/Settings/DerpFestCustomizations" name="android_packages_apps_ZeroOneCustomizations" remote="zeroone" />
   <project path="packages/apps/Smartspacer" name="android_packages_apps_Smartspacer" remote="derp" />
   <project path="packages/apps/SystemUIFundamental" name="android_packages_apps_SystemUIFundamental" remote="derp" />
   <project path="packages/apps/DerpFestClocks" name="android_packages_apps_DerpFestClocks" remote="derp" />
@@ -122,7 +122,7 @@
 
   <project path="vendor/certification" name="android_vendor_certification" remote="derp" />
   <project path="vendor/fontage" name="android_vendor_fontage" remote="derp" />
-  <project path="vendor/lineage" name="android_vendor_derpfest" remote="zeroone" />
+  <project path="vendor/lineage" name="android_vendor_zeroone" remote="zeroone" />
   <project path="vendor/overlay" name="android_vendor_overlay" remote="derp" />
   <project path="vendor/support" name="android_vendor_support" remote="derp" />
 

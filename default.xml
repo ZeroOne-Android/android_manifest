@@ -1102,6 +1102,6 @@
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
 
-  <include name="snippets/derp.xml" />
+  <include name="snippets/zeroone.xml" />
   <include name="snippets/lineage.xml" />
 </manifest>
